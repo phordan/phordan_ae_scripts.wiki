@@ -9,6 +9,7 @@ _**Effect Explorer and Dependency Checker**_ [_(download)_](https://github.com/p
 - **Dependency Checker** focuses only on one Comp, listing _all_ of the unique effect(s) it relies on in this manner:
    - _**"Direct"**_ dependencies, meaning effects used _directly on layers_ in the Target Comp. And...
    - _**"Nested"**_ effect dependencies, meaning effects used in comp(s) the target Comp contains, and is therefore reliant on in order to render in it's intended form.
+
 The main _Tree View_ is great for hunting down Effect locations, and seeing what fx the project uses in general, but look to _Dependency Checker_ for an accurate tell of "What effects does this comp need?" when handing off work, prepping to render on a different machine, or other QC situations.
 
 ### Phil's Toolbox
