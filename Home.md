@@ -3,7 +3,8 @@ Welcome! The `phordan_ae_scripts` repo is where I'm sharing the ScriptUI panels 
 
 ## Scripts:
 ### EfExDep Lite
-_**Effect Explorer and Dependency Checker**_
+_**Effect Explorer and Dependency Checker**_ [_(download)_](https://github.com/phordan/phordan_ae_scripts/blob/main/EfExDep%20Lite.jsx)
+
 - A *QC/Troubleshooting tool* that lets you see all the effects used in your project, with options for search-scope and view-grouping. 
 - **Dependency Checker** focuses only on one Comp, listing _all_ of the unique effect(s) it relies on in this manner:
    - _**"Direct"**_ dependencies, meaning effects used _directly on layers_ in the Target Comp. And...
@@ -11,7 +12,8 @@ _**Effect Explorer and Dependency Checker**_
 The main _Tree View_ is great for hunting down Effect locations, and seeing what fx the project uses in general, but look to _Dependency Checker_ for an accurate tell of "What effects does this comp need?" when handing off work, prepping to render on a different machine, or other QC situations.
 
 ### Phil's Toolbox
-_**Various Uncommon Utilities**_  
+_**Various Uncommon Utilities**_ [_(download [WIP])_](https://github.com/phordan/phordan_ae_scripts/blob/main/Phils%20Toolbox.jsx)
+
 This is a multi-purpose ScriptUI Panel that has a few different macros related to _applying expressions on properties_. 
 It lets you apply some pretty powerful expression-based features I use often pretty easily:
 - **Number Formatter**
