@@ -12,6 +12,14 @@ _**Effect Explorer and Dependency Checker**_ [_(download)_](https://github.com/p
 
 The main _Tree View_ is great for hunting down Effect locations, and seeing what fx the project uses in general, but look to _Dependency Checker_ for an accurate tell of "What effects does this comp need?" when handing off work, prepping to render on a different machine, or other QC situations.
 
+### [Font Wrangler](https://github.com/phordan/phordan_ae_scripts/wiki/Font-Wrangler)
+_**Lists fonts used in a comp**_
+Shows the fonts used in a single comp.
+> [!WARNING]
+> This script is limited to fonts set on the first character of a text layer.
+> It cannot look at fonts set by effects like Numbers, Red Giant effects, etc.
+> Workarounds for these cases are being looked into, and suggestions are welcome. 
+
 ### Phil's Toolbox
 _**Various Uncommon Utilities**_ [_(download [WIP])_](https://github.com/phordan/phordan_ae_scripts/blob/main/Phils%20Toolbox.jsx)
 
