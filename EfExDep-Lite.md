@@ -21,26 +21,26 @@ _**This script catalogs effects used in the active project, and the composition(
     - Ensures disabled effects are excluded from dependencies, unlike the tree view
 
 ### Available settings:
-    - show/hide disabled layers & effect instances
-    - use effect's displayName or matchName
-         - *when an effect uses multiple display names across the project (like if it was renamed), the matchName is always used*
+   - show/hide disabled layers & effect instances
+   - use effect's `displayName` or `matchName`
+      - *when an effect uses multiple display names across the project (like if it was renamed), the matchName is always used*
 
 ### Known Issues:
-    - `effect.displayName` in Tree View only uses the first `displayName` found in the project, not all of them
-    - Disabled effects still create "Effect" node in tree view
-    - Haven't implemented enabled/disabled instance count in summary yet
+   - `effect.displayName` in Tree View only uses the first `displayName` found in the project, not all of them
+   - Disabled effects still create "Effect" node in tree view
+   - Haven't implemented enabled/disabled instance count in summary yet
 
 ### TODO fix/features:
-    - Add Sorting options
-    - Add Filtering options like:
-         - first/third party effects
-         - Effect visibility toggle list populated from the effects found in project or selection
-         - A similar manufacturer toggle list
-         - A similar category toggle list
-    - Option to hide Counts in tree labels
-    - Ability to "expand all" or "collapse all" in tree
-    - Effect/Comp/Layer details dialog when double-clicking an item in the effectsTree
-    - Exporting effect reports to txt, csv, pdf, or json
-         - Project-wide reports with full detail & totals
-         - Reports optionally respect current view-filters
-         - Reports of individual comps, effects, or layers
+   - Add Sorting options
+   - Add Filtering options like:
+       - first/third party effects
+       - Effect visibility toggle list populated from the effects found in project or selection
+       - A similar manufacturer toggle list
+       - A similar category toggle list
+   - Option to hide Counts in tree labels
+   - Ability to "expand all" or "collapse all" in tree
+   - Effect/Comp/Layer details dialog when double-clicking an item in the effectsTree
+   - Exporting effect reports to txt, csv, pdf, or json
+       - Project-wide reports with full detail & totals
+       - Reports optionally respect current view-filters
+       - Reports of individual comps, effects, or layers
