@@ -2,7 +2,7 @@
 Welcome! The `phordan_ae_scripts` repo is where I'm sharing the ScriptUI panels I create for my own needs. When choosing ScriptUI over CEP extensions I usually focus on simple, distributable, single-purpose utilities for techniques I use often or find unique, as well as QC tools like Effect Explorer; I try to make anything I make in ScriptUI as easy to use as possible.
 
 ## Scripts:
-### EfExDep Lite
+### [EfExDep Lite](https://github.com/phordan/phordan_ae_scripts/wiki/EfExDep-Lite)
 ![image](https://github.com/user-attachments/assets/12a9afee-c1cd-427a-ab1b-9413abf435b9)
 _**Effect Explorer and Dependency Checker**_ [_(download)_](https://github.com/phordan/phordan_ae_scripts/blob/main/EfExDep%20Lite.jsx)
 - A *QC/Troubleshooting tool* that lets you see all the effects used in your project, with options for search-scope and view-grouping. 
